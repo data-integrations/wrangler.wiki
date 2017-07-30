@@ -1,14 +1,32 @@
 * Introduction
 * Tutorial
 * Concepts
-* Building Blocks
+* System Directives
+  * Parsers
+  * Output Formatters
+  * Transformations
+  * Encoders and Decoders
+  * Unique ID Generation
+  * Date Transformations
+  * Lookups
+  * Hashing and Masking
+  * Row Operations 
+  * Column Operations
+  * NLP 
+  * Transient In-Memory Counters
+  * Transformation Functions
 * Custom Directives (UDD)
   * What is UDD ?
   * Building UDD
   * UDD Lifecycle
+* Field Level Lineage
 * Aliasing and Restricting
+* Embedding Directives
+* Schema Registry
+* Pipeline Transform
 * Videos 
 * Recipes
-* Directive Index
+* Cheatsheet
 * Roadmap
-  * Upcoming Features
+* Technical Documents
+  * Custom Directive Internals
