@@ -3,7 +3,7 @@
   * Tutorial
   * Videos 
   * Recipes
-* Concepts
+* [Concepts](https://github.com/hydrator/wrangler/wiki/Concepts)
 * System Directives
   * Parsers
   * Output Formatters
