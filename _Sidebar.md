@@ -1,6 +1,6 @@
 * Introduction
 * Get Started
-  * Tutorial
+  * [Tutorial](https://github.com/hydrator/wrangler/wiki/Tutorial)
   * [Videos and Recipes](https://github.com/hydrator/wrangler/wiki/Videos-and-Recipes)
 * [Concepts](https://github.com/hydrator/wrangler/wiki/Concepts)
 * System Directives
