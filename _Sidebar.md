@@ -22,7 +22,7 @@
   * Building UDD
   * UDD Lifecycle
 * Field Level Lineage
-* Aliasing and Restricting
+* [Aliasing and Restricting](https://github.com/hydrator/wrangler/wiki/Aliasing-and-Restricting)
 * Embedding Directives
 * Schema Registry
 * Pipeline Transform
