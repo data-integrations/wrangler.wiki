@@ -27,7 +27,7 @@
 * Embedding Directives
 * Schema Registry
 * Pipeline Transform
-* Cheatsheet
+* [Cheatsheet](https://github.com/hydrator/wrangler/wiki/Cheatsheet)
 * Roadmap
 * Technical Documents
   * Custom Directive Internals
