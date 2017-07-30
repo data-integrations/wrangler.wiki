@@ -1,5 +1,8 @@
 * Introduction
-* Tutorial
+* Get Started
+  * Tutorial
+  * Videos 
+  * Recipes
 * Concepts
 * System Directives
   * Parsers
@@ -24,8 +27,6 @@
 * Embedding Directives
 * Schema Registry
 * Pipeline Transform
-* Videos 
-* Recipes
 * Cheatsheet
 * Roadmap
 * Technical Documents
