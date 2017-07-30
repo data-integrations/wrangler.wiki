@@ -6,6 +6,9 @@
   * What is UDD ?
   * Building UDD
   * UDD Lifecycle
+* Aliasing and Restricting
 * Videos 
 * Recipes
 * Directive Index
+* Roadmap
+  * Upcoming Features
